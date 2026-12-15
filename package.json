@@ -1,11 +1,12 @@
 {
   "name": "telegram-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for a personal Telegram account: read, search, download media, send only with explicit confirmation.",
+  "version": "1.1.0",
+  "description": "MCP server for a personal Telegram account: read, search, download media, delete own messages and send only with explicit confirmation.",
   "type": "module",
   "main": "server.mjs",
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check server.mjs"
   },
   "bin": {
     "telegram-mcp": "server.mjs"
